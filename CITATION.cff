@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or reconstruction, please cite it as below."
+title: "A Multi-Constraint Inverse Framework for Reconstructing the 1960 Kopperl Heat Burst"
+abstract: >-
+  A reproducible, openly graded forensic reconstruction of the 15 June 1960
+  Kopperl, Texas heat burst, formulated as a multi-constraint inverse
+  thermodynamic problem. Independent physical constraints (reported peak
+  temperature, surface lower bounds from scorched vegetation and warped
+  vehicles, convective heat flux, and dry-adiabatic parcel descent) are
+  solved jointly under a 3-6-9 Epistemic Operating System that grades every
+  claim as computed/verified [C] or reconstructed [H].
+authors:
+  - name: "Forensic Reconstruction Collective"
+keywords:
+  - heat burst
+  - forensic reconstruction
+  - inverse modeling
+  - thermodynamics
+  - atmospheric science
+  - extreme weather
+  - ERA5
+  - reanalysis
+  - Kopperl
+  - Texas
+license: MIT
+repository-code: "https://github.com/Michaelrobins938/kopperl-forensic-reconstruction"
+url: "https://github.com/Michaelrobins938/kopperl-forensic-reconstruction"
+date-released: 2026-08-27

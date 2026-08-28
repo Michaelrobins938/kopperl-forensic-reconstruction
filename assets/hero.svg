@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Kopperl 1960 heat burst forensic reconstruction schematic">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/>
+      <stop offset="1" stop-color="#06101f"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+    <marker id="ah" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#ffd166"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+
+  <!-- left title block -->
+  <text x="60" y="118" fill="#ffffff" font-size="54" font-weight="700">KOPPERL 1960</text>
+  <text x="62" y="158" fill="#ffd166" font-size="26" font-weight="600">Heat Burst Forensic Reconstruction</text>
+  <text x="62" y="194" fill="#9fb3c8" font-size="17">Multi-Constraint Inverse Thermodynamic Framework</text>
+  <text x="62" y="230" fill="#6f86a3" font-size="14">15 June 1960 &#183; Kopperl, Texas (32.07&#176;N, 97.50&#176;W)</text>
+  <text x="62" y="300" fill="#5f7796" font-size="13">A 3-6-9 Epistemic Operating System for historical extreme-weather events</text>
+
+  <!-- divider -->
+  <line x1="700" y1="40" x2="700" y2="320" stroke="#1c3a5e" stroke-width="2"/>
+
+  <!-- right schematic -->
+  <text x="930" y="44" fill="#cfe0f2" font-size="13" text-anchor="middle" font-weight="600">UPPER TROPOSPHERE</text>
+  <ellipse cx="930" cy="92" rx="118" ry="36" fill="#102a4c" stroke="#ffd166" stroke-width="2"/>
+  <text x="930" y="86" fill="#ffffff" font-size="15" text-anchor="middle" font-weight="600">300 hPa source</text>
+  <text x="930" y="106" fill="#ffd166" font-size="14" text-anchor="middle">&#920; = 137.2&#176;F</text>
+
+  <line x1="930" y1="128" x2="930" y2="196" stroke="url(#arrow)" stroke-width="4" marker-end="url(#ah)"/>
+  <text x="1062" y="150" fill="#ffb877" font-size="12" text-anchor="middle">dry adiabatic</text>
+  <text x="1062" y="166" fill="#ffb877" font-size="12" text-anchor="middle">descent</text>
+  <text x="1062" y="182" fill="#9fb3c8" font-size="11" text-anchor="middle">&#915;_d = 9.8 K/km</text>
+
+  <rect x="800" y="200" width="260" height="96" rx="10" fill="#0e2440" stroke="#3f6ea5" stroke-width="2"/>
+  <text x="930" y="222" fill="#cfe0f2" font-size="13" text-anchor="middle" font-weight="600">Surface constraints</text>
+  <text x="930" y="244" fill="#9fb3c8" font-size="12" text-anchor="middle">vehicles &#8805; 140&#176;F</text>
+  <text x="930" y="262" fill="#9fb3c8" font-size="12" text-anchor="middle">scorched cotton</text>
+  <text x="930" y="280" fill="#9fb3c8" font-size="12" text-anchor="middle">bursting thermometer</text>
+
+  <line x1="930" y1="296" x2="930" y2="318" stroke="#ffd166" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="930" y="340" fill="#ffd166" font-size="15" text-anchor="middle" font-weight="700">Peak 145&#8211;165&#176;F [H]</text>
+</svg>
