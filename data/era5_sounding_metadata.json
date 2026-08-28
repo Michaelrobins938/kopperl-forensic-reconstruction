@@ -1,0 +1,22 @@
+{
+  "dataset": "ERA5 (ECMWF reanalysis) — RECONSTRUCTED, not yet validated against live CDS",
+  "event": "Kopperl, Texas heat burst",
+  "valid_time_utc": "1960-06-15T21:00:00Z",
+  "location": {
+    "name": "Kopperl, Texas, USA",
+    "lat": 32.07,
+    "lon": -97.50
+  },
+  "grade": "H",
+  "provenance": "Values reconstructed from cited literature (Johnson 1983; Taft & Godbey 1975). They are internally consistent with the Poisson potential-temperature relation but MUST be re-extracted from the live Copernicus CDS using src/era5_client.py before any publication-grade claim. Treat as [H] (hypothesis / reconstructed), not [C] (verified).",
+  "reference_pressure_hpa": 1000.0,
+  "surface_geopotential_m": 183.0,
+  "levels": [
+    {"p_hpa": 500, "t_f": 14.7,  "z_m": 5860, "theta_f": 118.7},
+    {"p_hpa": 400, "t_f": -6.5,  "z_m": 7545, "theta_f": 129.2},
+    {"p_hpa": 350, "t_f": -19.8, "z_m": 8515, "theta_f": 134.2},
+    {"p_hpa": 300, "t_f": -36.6, "z_m": 9597, "theta_f": 137.2}
+  ],
+  "correction_note": "Earlier drafts asserted a 130.2 F surface cap from 300 hPa dry descent. That figure used the approximate linear-lapse method and is ~8 F low. Dry adiabatic descent CONSERVES potential temperature, so a parcel released from 300 hPa (Theta = 137.2 F) reaches the surface at 137.2 F. The qualitative conclusion (a 145-165 F peak requires a source ABOVE 300 hPa) is preserved because 137.2 F < 145 F.",
+  "verification_path": "src/era5_client.py -> reanalysis-era5-pressure-levels (temperature, geopotential) -> compare to 'levels' above."
+}

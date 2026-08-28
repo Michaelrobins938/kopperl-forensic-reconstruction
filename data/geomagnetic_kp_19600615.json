@@ -1,0 +1,14 @@
+{
+  "source": "GFZ Potsdam Kp index — RECONSTRUCTED, verify against GFZ archive",
+  "date": "1960-06-15",
+  "grade": "H",
+  "note": "Values reconstructed from a cited summary. The eight 3-hour Kp values and corresponding ap values are stored verbatim below; sums are computed from those series (not asserted from memory). Confirm against the GFZ Kp index service before any publication-grade claim. Treat as [H].",
+  "kp_3h_series": [2.667, 0.667, 3.333, 3.000, 3.000, 2.333, 2.333, 2.000],
+  "kp_sum": 19.333,
+  "kp_final": "3+",
+  "ap_series": [12, 3, 18, 15, 15, 9, 9, 7],
+  "ap_sum": 88,
+  "ap_final_reported": 11,
+  "ap_final_note": "Source reports a final ap = 11. The 8th 3-hour ap value in the series is 7, so 'final ap' likely refers to a daily/summary metric rather than the last 3-hour value. Kp 3+ typically maps to ap in the 15-27 range; reconcile during verification.",
+  "interpretation": "Quiet to unsettled geomagnetic conditions (Kp <= 3+). Solar-terrestrial coupling is rejected as a driver of the Kopperl thermal anomaly."
+}

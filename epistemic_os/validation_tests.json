@@ -1,0 +1,58 @@
+{
+  "description": "Programmatic compliance test matrix for the Kopperl 1960 reconstruction. Grades follow the 3-6-9 Epistemic OS: C = verified/consensus, D = supported but contested, H = hypothesis/reconstructed.",
+  "tests": [
+    {
+      "id": "T1",
+      "name": "potential_temperature_300hPa",
+      "expected_f": 137.2,
+      "tolerance_f": 0.5,
+      "method": "Poisson Theta = T*(1000/p)^kappa",
+      "grade": "C"
+    },
+    {
+      "id": "T2",
+      "name": "dry_descent_300hPa_equals_theta",
+      "expected_f": 137.2,
+      "tolerance_f": 0.5,
+      "assert": "lossless dry descent conserves Theta; surface T = Theta at p=1000 hPa",
+      "grade": "C"
+    },
+    {
+      "id": "T3",
+      "name": "reject_130p2_cap",
+      "assert": "dry_descent_from_300hPa != 130.2",
+      "rationale": "130.2 F came from the approximate linear-lapse method and is superseded by the exact Poisson result (137.2 F).",
+      "grade": "C"
+    },
+    {
+      "id": "T4",
+      "name": "source_above_300hPa_for_145F",
+      "assert": "theta_at_z>9597m yields T_surf in [145,165] F at entrainment eps <= 0.20",
+      "rationale": "Extrapolation above 300 hPa is model-dependent; hence [H].",
+      "grade": "H"
+    },
+    {
+      "id": "T5",
+      "name": "kp_sum_consistency",
+      "expected": 19.333,
+      "computed_from_series": true,
+      "series": [2.667, 0.667, 3.333, 3.000, 3.000, 2.333, 2.333, 2.000],
+      "grade": "H"
+    },
+    {
+      "id": "T6",
+      "name": "passive_surface_bound",
+      "assert": "T_surface_night <= T_ambient (no solar load)",
+      "rationale": "Establishes T_ambient >= 140 F lower bound from untouchable vehicles.",
+      "grade": "C"
+    },
+    {
+      "id": "T7",
+      "name": "convective_h_positive",
+      "expected_min": 50.0,
+      "unit": "W/m^2/K",
+      "method": "Dittus-Boelter Nu = 0.037 Re^0.8 Pr^(1/3); h = Nu*k/L",
+      "grade": "C"
+    }
+  ]
+}
